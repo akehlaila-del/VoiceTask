@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F3F7FF</color>
+    <color name="gray_soft">#EEF2FA</color>
+    <color name="green">#1FA463</color>
+    <color name="green_soft">#E4F7EE</color>
+    <color name="primary">#0B4EDB</color>
+    <color name="primary_dark">#0A3FAF</color>
+    <color name="primary_light">#2C7EF6</color>
+    <color name="primary_soft">#E7F0FF</color>
+    <color name="purple">#7B3FE4</color>
+    <color name="purple_soft">#F1EAFE</color>
+    <color name="red">#E23B3B</color>
+    <color name="red_soft">#FDECEC</color>
+    <color name="stroke">#E3EAF8</color>
+    <color name="text_primary">#0F1B33</color>
+    <color name="text_secondary">#6B7A99</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">VoiceTask</string>
+    <string name="listening">À l\'écoute…</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_statistics">Statistiques</string>
+    <string name="nav_tasks">Mes tâches</string>
+    <string name="next_tasks">Prochaines tâches</string>
+    <string name="no_next_task">Aucune tâche à venir</string>
+    <string name="no_today_task">Aucune tâche prévue aujourd\'hui</string>
+    <string name="press_to_speak">Appuyez pour parler</string>
+    <string name="recording_permission">L\'autorisation du microphone est nécessaire pour créer une tâche à la voix.</string>
+    <string name="reminder_channel_description">Notifications envoyées à l\'heure prévue des tâches</string>
+    <string name="reminder_channel_name">Rappels de tâches</string>
+    <string name="see_all">Voir tout</string>
+    <string name="tagline">Parlez, organisez, soyez productif !</string>
+    <string name="task_deleted">Tâche supprimée</string>
+    <string name="task_saved">Tâche enregistrée</string>
+    <string name="today_tasks">Tâches du jour</string>
+    <style name="TextMuted">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="TextTitle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.VoiceTask" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/primary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+</resources>

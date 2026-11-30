@@ -1,0 +1,198 @@
+[
+    {
+        "merged": "com.voicetask.app-debug-32:/menu_menu_bottom_nav.xml.flat",
+        "source": "com.voicetask.app-main-34:/menu/menu_bottom_nav.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/mipmap_ic_launcher.xml.flat",
+        "source": "com.voicetask.app-main-34:/mipmap/ic_launcher.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_tasks.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_tasks.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_calendar.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.voicetask.app-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_field.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_field.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_task_check_selector.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_task_check_selector.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_mic.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_mic.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_bell.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_bell.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_chip_red.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_chip_red.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_pill_primary.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_pill_primary.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_empty_bell.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_empty_bell.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/color_bottom_nav_tint.xml.flat",
+        "source": "com.voicetask.app-main-34:/color/bottom_nav_tint.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_check_circle.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_view_bottom_nav.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/view_bottom_nav.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_item_task.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_activity_notifications.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/activity_notifications.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_greeting_card.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_greeting_card.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_delete.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_chip_gray.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_chip_gray.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/color_chip_text.xml.flat",
+        "source": "com.voicetask.app-main-34:/color/chip_text.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_stats.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_stats.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_header.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_header.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_circle_outline.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_circle_outline.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_history.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_home.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_chip_purple.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_chip_purple.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/color_task_check_tint.xml.flat",
+        "source": "com.voicetask.app-main-34:/color/task_check_tint.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_add.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_mic_button.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_mic_button.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_arrow_forward.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_button_outline.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_edit.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_activity_settings.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/color_chip_background.xml.flat",
+        "source": "com.voicetask.app-main-34:/color/chip_background.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_more.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_more.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_chip_blue.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_chip_blue.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_notification.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_card.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_activity_task_detail.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_dialog_task_confirm.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/dialog_task_confirm.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_clock.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_activity_statistics.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/activity_statistics.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_bg_mic_ring.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/bg_mic_ring.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/layout_activity_my_tasks.xml.flat",
+        "source": "com.voicetask.app-main-34:/layout/activity_my_tasks.xml"
+    },
+    {
+        "merged": "com.voicetask.app-debug-32:/drawable_ic_settings.xml.flat",
+        "source": "com.voicetask.app-main-34:/drawable/ic_settings.xml"
+    }
+]
